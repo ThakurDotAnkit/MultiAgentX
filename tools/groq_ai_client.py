@@ -168,7 +168,7 @@ def get_groq_client() -> GroqClient:
 # from groq import Groq
 # import os
 #
-# client = Groq(api_key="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")
+# client = Groq(api_key="")
 #
 # models = client.models.list()
 #
